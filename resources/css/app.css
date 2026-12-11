@@ -1,0 +1,24 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../views/**/*.blade.php';
+
+@theme {
+    --font-sans: 'Plus Jakarta Sans', 'Instrument Sans', ui-sans-serif, system-ui, sans-serif;
+    --color-navy-950: #090e14;
+    --color-navy-900: #101820;
+    --color-navy-800: #16222e;
+    --color-navy-700: #1f3040;
+    --color-sport-400: #4ade80;
+    --color-sport-500: #22c55e;
+    --color-sport-600: #16a34a;
+}
+
+@layer base {
+    html {
+        scroll-behavior: smooth;
+    }
+}
